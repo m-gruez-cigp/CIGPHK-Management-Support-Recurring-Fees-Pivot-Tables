@@ -1,0 +1,2 @@
+"""Recurring fees automation package."""
+

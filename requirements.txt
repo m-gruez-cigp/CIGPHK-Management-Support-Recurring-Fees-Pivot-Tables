@@ -1,0 +1,4 @@
+openpyxl
+pytest
+# Build-time only for creating the standalone Windows executable
+pyinstaller
